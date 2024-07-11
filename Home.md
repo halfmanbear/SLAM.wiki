@@ -31,4 +31,6 @@
 
 6. **Original Game File Backups**: Original game file backups are automatically stored in `\SLAM\Games\DCS\Backup` by default. Note: Some mods may not replace original game files, so no Backup folder will be created.
 
+**Important: When you update DCS World be sure to disable all Core Mods beforehand & re-enable after the update has completed.**
+
 Thank you for using SLAM! If you encounter any issues or have feedback, please visit our [GitHub Issues page](https://github.com/halfmanbear/SLAM/issues).
