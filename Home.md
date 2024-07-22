@@ -1,6 +1,12 @@
 # Welcome to the SLAM wiki
 
-## Installation
+## Installation Video
+
+[![SLAM](https://img.youtube.com/vi/vYdIOOG0fUM/0.jpg)](https://www.youtube.com/watch?v=vYdIOOG0fUM "SymLink Advanced Mod-manager (SLAM) for DCS")
+
+---
+
+## Installation Steps
 
 1. **Download the Release ZIP**: Found here [Releases](https://github.com/halfmanbear/SLAM/releases)
 
