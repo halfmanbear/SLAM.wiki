@@ -23,6 +23,8 @@
    - **For Windows**: Double-click `install.bat` to create the `SLAM` desktop shortcut.
    - Use the desktop shortcut to launch SLAM with the necessary permissions.
 
+---
+
 ## Using SLAM
 
 1. **Run SLAM**: Use the desktop shortcut created during the installation to run `SLAM`.
@@ -38,5 +40,19 @@
 6. **Original Game File Backups**: Original game file backups are automatically stored in `\SLAM\Games\DCS\Backup` by default. Note: Some mods may not replace original game files, so no Backup folder will be created.
 
 **Important: When you update DCS World be sure to disable all Core Mods beforehand & re-enable after the update has completed.**
+
+---
+
+## Updating Slam
+
+1. **Download the Release ZIP**: Found here [Releases](https://github.com/halfmanbear/SLAM/releases)
+
+2. **Extract**: Extract the .zip / `SLAM` folder.
+
+3. Copy the new `install.bat`,`create-shortcut.ps1` & `main.ps1` to your previously configured `SLAM` folder & replace the files there.
+
+4. Run `install.bat` and use the new desktop shortcut (it should overwrite any duplicate/previous shortcuts there)
+
+---
 
 Thank you for using SLAM! If you encounter any issues or have feedback, please visit our [GitHub Issues page](https://github.com/halfmanbear/SLAM/issues).
