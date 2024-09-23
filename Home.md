@@ -8,7 +8,7 @@
 
 ## Installation Steps
 
-1. **Download & Install Powershell v7**: Found here [PowerShell-7.4.5-win-x64.msi](https://github.com/PowerShell/PowerShell/releases/download/v7.4.5/PowerShell-7.4.5-win-x64.msi)
+1. **Download & Install winget from Microsoft **: Found here [winget](https://www.microsoft.com/p/app-installer/9nblggh4nns1#activetab=pivot:overviewtab)
 
 2. **Download the Release ZIP**: Found here [Releases](https://github.com/halfmanbear/SLAM/releases)
 
