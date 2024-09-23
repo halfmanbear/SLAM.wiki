@@ -8,17 +8,19 @@
 
 ## Installation Steps
 
-1. **Download the Release ZIP**: Found here [Releases](https://github.com/halfmanbear/SLAM/releases)
+1. **Download & Install Powershell v7**: Found here [PowerShell-7.4.5-win-x64.msi](https://github.com/PowerShell/PowerShell/releases/download/v7.4.5/PowerShell-7.4.5-win-x64.msi)
 
-2. **Extract the ZIP**: Extract the `SLAM` folder to your desired Mod Files location.
+2. **Download the Release ZIP**: Found here [Releases](https://github.com/halfmanbear/SLAM/releases)
 
-3. **Configure DCS Install Location**:
+3. **Extract the ZIP**: Extract the `SLAM` folder to your desired Mod Files location.
+
+4. **Configure DCS Install Location**:
    - Open `\SLAM\config.txt` and edit `CoreGameDirectory=` and `SavedGamesDirectory=` paths if needed. The default is 'Release'.
 
-4. **Add Mod Folders**:
+5. **Add Mod Folders**:
    - Add mod folders and files to `\SLAM\Games\DCS\Core Mods\` and `\SLAM\Games\DCS\Saved Games Mods\` as needed.
 
-5. **Run the Setup**:
+6. **Run the Setup**:
    - **Note**: If a blue SmartScreen warning appears click `More info` then `Run anyway`
    - **For Windows**: Double-click `install.bat` to create the `SLAM` desktop shortcut.
    - Use the desktop shortcut to launch SLAM with the necessary permissions.
